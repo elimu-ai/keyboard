@@ -1,5 +1,5 @@
 [versions]
-elimuContentProvider = "1.5.2"
+elimuContentProvider = "1.5.4"
 junit = "4.13.2"
 androidXJunit = "1.3.0"
 androidXEspresso = "3.7.0"
